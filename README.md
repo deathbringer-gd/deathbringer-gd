@@ -14,7 +14,7 @@
 
 **Systems** — C, Assembly, Linux
 
-**Security** — Bug-bounty, Web hacking, 3 valid bugs found, 1 RCE
+**Security** — Bug-bounty, Web hacking, 3 valid bugs found, 2 RCEs
 
 **Automation** — Python, Security tooling
 
