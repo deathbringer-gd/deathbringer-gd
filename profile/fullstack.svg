@@ -111,7 +111,7 @@
 
     <rect x="125"
           y="172"
-          width="207.9"
+          width="201.1"
           height="8"
           rx="4"
           fill="#58A6FF"/>
@@ -122,7 +122,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="12"
           text-anchor="end">
-      70.5%
+      68.2%
     </text>
     
     <text x="48" y="203"
@@ -141,7 +141,7 @@
 
     <rect x="125"
           y="192"
-          width="81.1"
+          width="84.7"
           height="8"
           rx="4"
           fill="#58A6FF"/>
@@ -152,14 +152,14 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="12"
           text-anchor="end">
-      27.5%
+      28.7%
     </text>
     
     <text x="48" y="223"
           fill="#C9D1D9"
           font-family="Arial, Helvetica, sans-serif"
           font-size="13">
-      HTML
+      TypeScript
     </text>
 
     <rect x="125"
@@ -171,7 +171,7 @@
 
     <rect x="125"
           y="212"
-          width="2.6"
+          width="5.0"
           height="8"
           rx="4"
           fill="#58A6FF"/>
@@ -182,14 +182,14 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="12"
           text-anchor="end">
-      0.9%
+      1.7%
     </text>
     
     <text x="48" y="243"
           fill="#C9D1D9"
           font-family="Arial, Helvetica, sans-serif"
           font-size="13">
-      TypeScript
+      HTML
     </text>
 
     <rect x="125"
@@ -201,7 +201,7 @@
 
     <rect x="125"
           y="232"
-          width="1.7"
+          width="2.5"
           height="8"
           rx="4"
           fill="#58A6FF"/>
@@ -212,7 +212,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="12"
           text-anchor="end">
-      0.6%
+      0.8%
     </text>
     
     <text x="48" y="263"
@@ -231,7 +231,7 @@
 
     <rect x="125"
           y="252"
-          width="1.7"
+          width="1.6"
           height="8"
           rx="4"
           fill="#58A6FF"/>
@@ -242,7 +242,7 @@
           font-family="Arial, Helvetica, sans-serif"
           font-size="12"
           text-anchor="end">
-      0.6%
+      0.5%
     </text>
     
 
